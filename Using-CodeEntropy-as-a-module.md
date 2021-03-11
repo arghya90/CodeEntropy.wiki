@@ -1,6 +1,4 @@
-Welcome to the CodeEntropy wiki!
-
-# Using CodeEntropy to compute entropy
+# Using CodeEntropy as a python module to compute entropy
 
 This example demonstrates the use of CodeEntropy as a python package to compute the vibrational entropy of a molecule by Multiscale-cell-correlation method using its API features. The example shows entropy calculation at 3 different levels of hierarchy - *molecule (M) level*, *nucleotide (N)* / *residue (R) level* and *united-atom (UA) level*. 
 
