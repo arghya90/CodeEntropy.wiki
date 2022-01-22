@@ -38,7 +38,7 @@ Selections can be made using the following *selection tokens*. The feature it sh
 
 * "BONDed_to < index of an atom (0-indexed) >" # selects all the atoms covalently bonded to the atom with the provided index 
 
-* "BONHydrogen < index of an atom (0-indexed >" # select an atom and the hydrogens covalently bonded to it.
+* "BONHydrogen < index of an atom (0-indexed >" # select an atom and the hydrogens covalently bonded to it (includes the atom itself).
 
 As one can see, selection tokens differ in what arguments they accept. Some accept no argument while others accept one. Together with its argument, the token must be supplied as a python string. This makes it easy to use variables and formatted or f-strings. The above example can be replicated in the following way
 ```
