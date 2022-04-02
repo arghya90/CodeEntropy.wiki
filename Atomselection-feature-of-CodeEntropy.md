@@ -34,6 +34,8 @@ Selections can be made using the following *selection tokens*. The feature it sh
 
 * "RESId < residue_id >" # selects atoms in a residue with resid _residue_id_
 
+* "RESD <residue index (0-based)>" # selects atoms in a residue matched by a 0-indexed residue index
+
 * "BYNUmber < index of an atom (0-indexed) > " # selects a single atom with provided index (as present in the topology file) 
 
 * "BONDed_to < index of an atom (0-indexed) >" # selects all the atoms covalently bonded to the atom with the provided index 
